@@ -48,3 +48,4 @@ Rules to remember
 embed_dim must be divisible by num_heads
 Default tensor layout is (seq_len, batch, embed_dim); with batch_first=True it is (batch, seq_len, embed_dim)
 Run notebook cells in order; later cells depend on names defined earlier
+#### I wontRemove Mother Fiuckers
